@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Enhancer",
+  "description": "Upload an image and provide a prompt to enhance it with high-quality AI processing. Compare the original and enhanced images side-by-side and download your result.",
+  "requestFramePermissions": []
+}
